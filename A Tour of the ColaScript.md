@@ -8,7 +8,6 @@ Chapters:
 - Variables and base types.
 - Arrays.
 - Operators.
-- Assignment.
 - Functions.
 - Conditions and loops.
 - Property accessors.
