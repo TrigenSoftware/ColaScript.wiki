@@ -31,7 +31,10 @@ console.log(nums[14 %% nums.length]); // 4
 
 ```JavaScript
 defaults(Object input, Object defaults) {
-    for (int key in defaults) input[key] ?= defaults[key];
+    for int key in defaults {
+        input[key] ?= defaults[key];
+    }
+
     return input;
 }
 
@@ -68,5 +71,7 @@ bool isntString = 3.14 isnt String; // true
 - As in CoffeeScript, you can use `chained comprassions`:
 
 ```JavaScript
-if( 1 < x < 100 ) console.log("x E ( 1 ; 100 )");
+if 1 < x < 100 {
+    console.log("x E ( 1 ; 100 )");
+}
 ```
