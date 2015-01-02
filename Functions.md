@@ -1,15 +1,15 @@
 You have possibility to declarate functions without `function` keyword, with type and modificators:
 
 ```JavaScript
-function f1(){
+function f1() {
     return "classic js function definition";	
 }
 	
-export void f2(){
+export void f2() {
     console.log("void function");	
 }
 	
-covert window.f3(){
+covert window.f3() {
     console.log("dynamic function");
 }
 ```
@@ -44,7 +44,7 @@ hello();                                             // Hello World!
 As in CoffeScript we can declare `splated` argument
 
 ```JavaScript
-info(name, skills...){
+info(name, skills...) {
     console.log("My name is @name, my skills:");
     skills.forEach((skill) => console.log("@skill,"));
 }
