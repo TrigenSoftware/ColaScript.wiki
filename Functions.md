@@ -15,7 +15,7 @@ covert window.f3(){
 ```
 
 list of `modificators`:
-- `covert` to define unenumerable property (not var)
+- `covert` to define unenumerable property (not function)
 - `export` to export function or property from module
 - `async` to async using with Promises ([read more](https://github.com/TrigenSoftware/ColaScript/wiki/Asynchrony))
 	
