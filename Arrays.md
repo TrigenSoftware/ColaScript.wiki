@@ -1,4 +1,3 @@
-#### Arrays
 Most of array features were taken from CoffeeScript:
 
 ```JavaScript
