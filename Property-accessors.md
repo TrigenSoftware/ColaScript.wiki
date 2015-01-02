@@ -3,7 +3,7 @@ From Dart was taken `cascade accessor`:
 ```JavaScript
 document.querySelector("#myelement").style
 ..fontSize = "16px"
-..color   =  "black";
+..color    =  "black";
 ```
 		
 but ColaScript have some modification:     
