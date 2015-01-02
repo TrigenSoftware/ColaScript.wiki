@@ -99,7 +99,7 @@ List2
 align goes by closing-quote. 
 
 #### RegExps
-Modifer `x` skips whitespaces and new-line same as if you use multiline RegExp:
+Modifer `x` skips whitespaces and `new-line` same as if you use multiline RegExp:
 
 ```JavaScript
 // White spaces with `x` modifier will be removed.
