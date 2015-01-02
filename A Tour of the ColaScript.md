@@ -9,7 +9,7 @@ Chapters:
 - Arrays.
 - Operators.
 - Functions.
-- Conditions and loops.
+- Conditions and switches.
 - Property accessors.
 - Classes and singletons.
 - Compiler commands.
