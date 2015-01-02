@@ -3,9 +3,9 @@
 You can define vars with any type (yet without checking).
 
 ```JavaScript
-var num = 1;               // valid JavaScript
+var num = 1;               
 int i, j = 3;
-String str = "someString"; // yes, you can use ` quotes
+String str = "someString";
 ```
 
 Exists possibility to define object's property: 
@@ -59,7 +59,7 @@ no == false && off == false;
 ColaScript have strings templating! You can paste value of variable in strings:
 
 ```JavaScript
-console.log("my login in twitter \@@twLogin");
+console.log(`my login in twitter \@@twLogin`); // and yes, you can ` quotes
 ```
 	
 Also we can paste result of expression by this way:
