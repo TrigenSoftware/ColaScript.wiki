@@ -64,3 +64,9 @@ bool isRegExp = /[^\d]+/g is RegExp; // true
 ```JavaScript
 bool isntString = 3.14 isnt String; // true
 ```
+
+- As in CoffeeScript, you can use `chained comprassions`:
+
+```JavaScript
+if( 1 < x < 100 ) console.log("x E ( 1 ; 100 )");
+```
