@@ -8,7 +8,7 @@ switch {
     when score < 90: 'B';
     default: 'A';
 }
-```JavaScript
+```
 
 As you see, you can use keyword `when`, it's like `case`, but if the condition is satisfied, `switch` will `break`'ed.
 
