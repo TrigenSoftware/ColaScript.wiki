@@ -58,6 +58,7 @@ export class DataList extends ListData {
 
 #### Singletones
 
+```JavaScript
 singleton HttpRequest {
 
     // it will be moved in constructors
@@ -77,6 +78,7 @@ singleton HttpRequest {
         xhr.send();
     }
 }
+```
 
 list of `modificators`:
 - `static` to define static members
