@@ -25,6 +25,13 @@ From Dart we have borrowed arrow-functions:
 String helloString(name) => "Hello @name!";
 ```	
 
+You can define getters and setters by this way:
+
+```JavaScript
+covert int get Math.rand() => 123;
+covert int set Math.rand(int val) => console.log(val);
+```
+
 Arguments have `positional` or `named` types and can have default value:
 
 ```JavaScript
