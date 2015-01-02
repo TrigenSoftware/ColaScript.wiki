@@ -40,3 +40,5 @@ for _ of [5...10] {
     console.log(_);
 }
 ```
+
+As you can see `for` (as well as `if`, `while` and `switch`) may used without brackets (also you can use old syntax).
