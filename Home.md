@@ -1,6 +1,6 @@
 ![logo](https://raw.githubusercontent.com/TrigenSoftware/ColaScript/master/colalogo.png)
 
-ColaScript is the language that compiles into JavaScript. This language is similar to Dart, CoffeeScript, Python, Go and PHP, with some original ideas. Compiler based on [UglifyJS2](https://github.com/mishoo/UglifyJS2). You can try ColaScript [here (stable)](http://cola.trigen.pro) or [here (dev)](http://cola.trigen.pro/dev/).
+ColaScript is the language that compiles into JavaScript. This language is similar to Dart, CoffeeScript, Python, Go and PHP, with some original ideas. Compiler based on [UglifyJS2](https://github.com/mishoo/UglifyJS2). You can try ColaScript [here (stable)](http://cola.trigen.pro) or [here (dev)](http://cola.trigen.pro/dev/). [Learn more about ColaScript](https://github.com/TrigenSoftware/ColaScript/wiki/A-Tour-of-the-ColaScript).
 
 ## Installation
 
