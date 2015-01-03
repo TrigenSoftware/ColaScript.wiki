@@ -70,13 +70,8 @@ singleton HttpRequest {
         var xhr = new XMLHttpRequest();
 		    
         xhr.onreadystatechange() {
-           if xhr.readyState != 4 {
-               return;
-           }
-
-           if xhr.status == 200 {
-               cb(xhr.response);
-           }
+           if (xhr.readyState != 4) return;
+           if (xhr.status == 200) cb(xhr.response);
         }
 		    
         xhr.open("GET", url, true);
