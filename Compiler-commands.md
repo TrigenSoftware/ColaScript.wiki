@@ -4,7 +4,7 @@
 @require "./library/jquery.js" "./library/underscore.js" 
 ```
 		
-- `@include` inserts included code in `@include` place
+- `@include` inserts included code at `@include` place
 
 ```JavaScript		
 @include "./app/my.js"
