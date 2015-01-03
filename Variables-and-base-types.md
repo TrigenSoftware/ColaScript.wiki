@@ -23,7 +23,7 @@ const myProfile.age = 10;
 list of `modificators`:
 - `const` to define constant
 - `covert` to define unenumerable property (not var)
-- `export` to export var or property from module
+- `export` to export var or property from module ((read more)[https://github.com/TrigenSoftware/ColaScript/wiki/Modules])
 
 #### Variables assignment 
 
