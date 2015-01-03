@@ -22,3 +22,29 @@ Array users = [];
 @export each as forEach from "underscore"
 @export "mylib" // re-export all
 ```
+
+To associate package names with sources you should create `packages.json` file.
+
+```JSON
+{
+    "underscore": "./components/jashkenas/underscore/1.7.0/underscore.js",
+    "uid": "./components/matthewmueller-uid@0.0.2/index.js",
+    "fmt": "./components/yields-fmt@0.1.0/index.js"
+}
+```
+
+For `browser-cola` you can use next code in html:
+
+```html
+<script type="text/packages-json">
+{
+    "underscore": "./components/jashkenas/underscore/1.7.0/underscore.js",
+    "uid": "./components/matthewmueller-uid@0.0.2/index.js",
+    "fmt": "./components/yields-fmt@0.1.0/index.js"
+}
+</script>
+
+or 
+
+<script type="text/packages-json" src="custom/path/to/packages.json"></script>
+```
