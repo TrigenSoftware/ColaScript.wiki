@@ -8,7 +8,7 @@ With `@import` command you can import modules:
 @import dirname from 'path'
 @import print as echo, prompt as ask, test from 'mylib'
 		
-String code = fs.readFileSync(dirname(filePath) + "/main.cola", "utf8");
+String code = fs.readFileSync(dirname(test) + "/main.cola", "utf8");
 echo("hello!");
 ```
 
