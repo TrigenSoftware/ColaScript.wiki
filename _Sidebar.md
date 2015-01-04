@@ -1,4 +1,5 @@
 * [Home](https://github.com/TrigenSoftware/ColaScript/wiki)
+* [Tools](https://github.com/TrigenSoftware/ColaScript/wiki/Tools)
 * [A Tour of the ColaScript](https://github.com/TrigenSoftware/ColaScript/wiki/A-Tour-of-the-ColaScript)
     - [Variables and base types](https://github.com/TrigenSoftware/ColaScript/wiki/Variables-and-base-types)
     - [Arrays](https://github.com/TrigenSoftware/ColaScript/wiki/Arrays)
