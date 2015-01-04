@@ -1,4 +1,4 @@
-*Gulp Cola*
+[*Gulp Cola*](https://github.com/TrigenSoftware/gulp-cola)
 ==========
 
 Compiler plugin for Gulp.
@@ -14,7 +14,7 @@ From NPM for programmatic use:
 $ npm install gulp-cola
 ```
 
-*Cosmo Cola*
+[*Cosmo Cola*](https://github.com/TrigenSoftware/cosmo-cola)
 ==========
 
 Plugin for Meteor.
