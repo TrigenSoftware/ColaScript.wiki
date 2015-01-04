@@ -1,7 +1,7 @@
 *Gulp Cola*
 ==========
 
-[ColaScript](https://github.com/TrigenSoftware/ColaScript) compiler plugin for Gulp.
+Compiler plugin for Gulp.
 
 ## Installation
 
@@ -17,7 +17,7 @@ $ npm install gulp-cola
 *Cosmo Cola*
 ==========
 
-[ColaScript](https://github.com/TrigenSoftware/ColaScript) plugin for Meteor.
+Plugin for Meteor.
 
 ## Installation
 
