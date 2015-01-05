@@ -3,7 +3,7 @@ ColaScript supports exits CommonJS modules and have syntax to create them.
 With `@import` command you can import modules:
 
 ```JavaScript
-@import 'sugar' // import into root scope
+@import 'sugar' // import all items in current scope
 @import 'fs' as fs
 @import dirname from 'path'
 @import print as echo, prompt as ask, test from 'mylib'
