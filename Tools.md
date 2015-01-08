@@ -29,7 +29,7 @@ From Atmosphere:
 $ meteor add dangreen:cosmo-cola
 ```
 
-*Dr Package*
+[*Dr Package*](https://github.com/TrigenSoftware/Dr-Package)
 ==========
 
 Utility for [collecting CommonJS packages](https://github.com/TrigenSoftware/ColaScript/wiki/Modules).
