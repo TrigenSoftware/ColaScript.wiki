@@ -1,3 +1,5 @@
+*(This is an experimental features! To use it with node, you should install `promise` package.)*
+
 With `async` modificator function returns a `Promise`. In `async` function available `resolve` and `reject` operators. 
 
 ```JavaScript
