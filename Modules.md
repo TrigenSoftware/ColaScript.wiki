@@ -23,7 +23,7 @@ Array users = [];
 @export "mylib" // re-export all
 ```
 
-To associate package names with sources you should create `packages.json` file.
+To associate package names with sources you should create `packages.json` file. You can generate this file with [Dr Package](https://github.com/TrigenSoftware/Dr-Package).
 
 ```JSON
 {
