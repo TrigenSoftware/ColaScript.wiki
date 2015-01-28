@@ -16,6 +16,12 @@ document.querySelector("#myelement")
 ..innerHTML = "Hello World!";
 ```
 
+and in ColaScript you can define a function in cascade:
+
+```JavaScript
+FileReader reader = new FileReader()..onload(loadEvent) {...}
+```
+
 From CoffeeScript was taken `prototype accessor`:
 
 ```JavaScript
