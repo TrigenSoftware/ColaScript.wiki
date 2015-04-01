@@ -1,10 +1,10 @@
 ![logo](https://raw.githubusercontent.com/TrigenSoftware/ColaScript/master/colalogo.png)
 
-ColaScript is the language that compiles into JavaScript. This language is similar to Dart, CoffeeScript, Python, Go and PHP, with some original ideas. Compiler based on [UglifyJS2](https://github.com/mishoo/UglifyJS2). You can try ColaScript [here (stable)](http://cola.trigen.pro) or [here (dev)](http://cola.trigen.pro/dev/). [Learn more about ColaScript](https://github.com/TrigenSoftware/ColaScript/wiki/A-Tour-of-the-ColaScript).
+ColaScript is a language that compiles into JavaScript. ColaScript is similar to Dart, CoffeeScript, Python, Go and PHP, with some original ideas. Compiler based on [UglifyJS2](https://github.com/mishoo/UglifyJS2). You can try ColaScript [here (stable)](http://cola.trigen.pro) or [here (dev)](http://cola.trigen.pro/dev/). [Learn more about ColaScript](https://github.com/TrigenSoftware/ColaScript/wiki/A-Tour-of-the-ColaScript).
 
 ## Installation
 
-Firstly, make sure you have installed the latest version of [node.js](http://nodejs.org/)
+Firstly, make sure you have the latest version of [node.js](http://nodejs.org/)
 (You may need to restart your computer after this step).
 
 From NPM for use as a command line app:
@@ -35,7 +35,7 @@ $ npm link .
 
 ## Usage
     
-Use it same as in [UglifyJS2](https://github.com/mishoo/UglifyJS2), except:
+Usage is identical to [UglifyJS2](https://github.com/mishoo/UglifyJS2), except for:
 
 ```
 -j, --js, --javascript        Work with JavaScript (by default Cola will
@@ -44,7 +44,7 @@ Use it same as in [UglifyJS2](https://github.com/mishoo/UglifyJS2), except:
 -P, --packages                Path to packages.json (packages.json by
                               default).                               [string]
 -i, --ignore-main-wrapping    Ignore `main` wrapping.                [boolean]
---browser-cola                Build itself (Cola) for running Cola in browser.
+--browser-cola                Build ColaScript for running Cola in browser.
                                                                      [boolean]
 ```
        
