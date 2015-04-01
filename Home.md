@@ -4,7 +4,7 @@ ColaScript is a language that compiles into JavaScript. ColaScript is similar to
 
 ## Installation
 
-Firstly, make sure you have the latest version of [node.js](http://nodejs.org/)
+First of all, make sure you have the latest version of [node.js](http://nodejs.org/)
 (You may need to restart your computer after this step).
 
 From NPM for use as a command line app:
