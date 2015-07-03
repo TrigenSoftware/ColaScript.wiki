@@ -38,8 +38,8 @@ Arguments have `positional` or `named` types and can have default value:
 hello(String name:) => console.log("Hello @name!");
 hello(name: 'dangreen');                             // Hello dangreen!
 		
-hello(name: "World") => console.log("Hello @name!");
-hello();                                             // Hello World!
+hello(name: "World") => console.log("Hello @name!"); // Hello World!
+hello();                                             // Error
 
 // or
 
